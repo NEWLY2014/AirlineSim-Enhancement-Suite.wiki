@@ -30,3 +30,5 @@ In the second case, both Manchester → Amsterdam departures lost money, **750 t
 For example, if both losing departures had many empty Economy seats at 200 and **Current Price** is still 200, check whether other departures at that fare also had weak loads. If both were nearly full, look at the revenue and costs in their flight reports to see how much those occupied seats earned relative to the cost of operating the flight.
 
 If **Analysis Price** is 200 and **Current Price** is already 220, those loads describe the earlier fare. Check **Note** for the basis of the calculation and revisit Inventory after a flight at 220 is airborne or has finished. That gives you evidence about the fare currently on sale before you decide whether to change it again.
+
+Once Regional B has flown at 220, [evaluate the fare change](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Evaluate-a-fare-change) by comparing the two Economy loads with the contributions from the outbound flights at each fare.
