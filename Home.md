@@ -4,4 +4,6 @@ How full were your flights at the fare you charged? AirlineSim Enhancement Suite
 
 **[Analyze your first route with AES](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-your-first-route-with-AES)** walks you from your airline’s schedule to a saved snapshot. You’ll learn which flights count toward the load figure and how to decide whether a suggested fare is worth applying.
 
+**[Set pricing rules for each cabin](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Set-pricing-rules-for-each-cabin)** uses the same Economy snapshot to compare two fare suggestions. Work through the numbers, then choose how each cabin responds as its seats fill.
+
 If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).

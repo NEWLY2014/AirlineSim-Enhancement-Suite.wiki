@@ -32,3 +32,5 @@ Now compare **Analysis Price** with **Current Price**. AES looks first for in-fl
 Click **save snapshot data** and look for **Data Saved!**. This records the analysis in your browser for the current game date. The separate **apply new prices (and save data)** button submits the suggested prices to AirlineSim. Saving the snapshot is enough for this walkthrough.
 
 Return to **Route Management** and click **Reload table** to see the saved figures alongside the route. On a later visit, open its Inventory page and look under **Historical Data** to compare dates. If your baseline is missing, clear **Show only dates when pricing changed** in **History Options** to include days when you saved a snapshot and kept the same fare.
+
+To use that baseline to choose a fare, continue with [Set pricing rules for each cabin](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Set-pricing-rules-for-each-cabin). You’ll see how the same 85% Economy load can produce two different suggestions.
