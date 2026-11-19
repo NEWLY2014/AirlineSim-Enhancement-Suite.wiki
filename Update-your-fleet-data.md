@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Fleet and flight finances](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Fleet-and-flight-finances)
+
 Open **Fleet Management** and select the fleet you want to update. Once its aircraft list loads, AES saves that fleet’s roster in your browser. If your airline has several fleets, visit each one in turn.
 
 ## What AES saves

@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Routes and pricing](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Routes-and-pricing)
+
 Regional B’s two Manchester → Amsterdam departures lost 420 and 330 at an Economy fare of 200. Suppose you raise the fare to 220. Did the higher fare help? Inventory can tell you how many seats sold at each price. The flight reports tell you whether the departures earned more after costs.
 
 ## Find a snapshot for each fare

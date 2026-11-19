@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Fleet and flight finances](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Fleet-and-flight-finances)
+
 Of your six Regional aircraft and two Cargo aircraft, which deserves a closer look first? The **Aircraft Profitability** dashboard gives you one row per aircraft. Start with the lowest profits, then check how many flights contributed and when their results were collected. A loss across a complete set of recent flights calls for a different next step than a low total based on a single flight.
 
 ## Find the aircraft worth opening

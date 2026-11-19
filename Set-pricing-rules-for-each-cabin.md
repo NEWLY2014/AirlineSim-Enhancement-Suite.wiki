@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Routes and pricing](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Routes-and-pricing)
+
 At an Economy load of 85%, should you raise the fare as soon as the cabin crosses a threshold, or raise it a little more with each additional seat you fill? AES supports both policies. **Step rules** give each load band a fixed adjustment. **Control-point pricing** lets the adjustment change gradually between loads you choose.
 
 Take the Economy cabin from [Analyze your first route with AES](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-your-first-route-with-AES). For this example, the current fare is still **200**, and flights at that fare filled **85%** of the available seats. Assume the game’s default Economy fare for this route is **160**. One percentage point (pp) of the default fare is therefore **1.60**. We’ll use the same fare, load and price limits for both policies.

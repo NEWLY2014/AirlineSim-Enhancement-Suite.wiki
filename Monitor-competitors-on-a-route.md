@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Competition and passenger choices](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Competition-and-passenger-choices)
+
 After Regional B raised its Manchester → Amsterdam Economy fare from 200 to 220, bookings fell from 170 to 160 across the same 200 available seats. Did passengers have more departures to choose from? Use **Competitor Monitoring** to reconstruct the timetable they faced, then compare it with the flights behind your Inventory snapshots.
 
 ## Follow a rival and save its schedule

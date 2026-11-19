@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Fleet and flight finances](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Fleet-and-flight-finances)
+
 In [Update your fleet data](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Update-your-fleet-data), you saved six aircraft from Regional and two from Cargo. To find out how much one of the Regional aircraft earned, start with its registration and collect the financial results for its flights. The roster records which aircraft belongs to Regional. The flight results supply the amount shown under **Profit/Loss**.
 
 ## Collect the flights that count

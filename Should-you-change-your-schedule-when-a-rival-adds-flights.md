@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Competition and passenger choices](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Competition-and-passenger-choices)
+
 Regional B charges 220 for Economy from Manchester to Amsterdam. A rival has added a Tuesday morning departure close to Regional B’s, while Thursday’s timetable is unchanged. **Keep the fare and schedule steady for the next few comparable departures.** The first Tuesday flight at 220 lost money, but it still earned more than its Tuesday predecessor at 200. Here’s how to decide whether that first result holds up and what to change if it does.
 
 ## Compare departures in the two time slots

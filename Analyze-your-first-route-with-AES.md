@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Routes and pricing](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Routes-and-pricing)
+
 Choose a route where at least one flight is airborne or has already landed. You’ll use its Inventory page to answer a simple question: how full was a cabin at the fare you charged? Then you’ll save today’s figures so you can compare them with a later flight.
 
 ## 1. Find the route on your dashboard

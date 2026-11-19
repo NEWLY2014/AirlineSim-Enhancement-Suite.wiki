@@ -1,3 +1,5 @@
+[Player guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Home) › [Fleet and flight finances](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Fleet-and-flight-finances)
+
 Regional B showed a loss of **600 across three flights** in the [fleet comparison](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Compare-profit-across-your-fleet). Before changing a fare, find out where that loss occurred. One unusually poor departure calls for a look at its flight report. Repeated losses in the same direction give you a reason to examine that route’s loads and fares.
 
 ## Trace the loss to individual flights
