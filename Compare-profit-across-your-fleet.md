@@ -28,3 +28,5 @@ Suppose four of your eight aircraft show the following figures. Regional A is th
 Tick the aircraft’s row, then choose **Actions → Open aircraft (max 10)**. On its **Flights** page, compare the flight dates and the **Extract date** beside each **Profit/Loss** figure. The dashboard’s **Profit extract date** is the time recorded for the aircraft summary. Even two summaries saved at noon can draw on flights collected at different times.
 
 If the dates differ materially, a flight has since landed, or a result is missing, click **Extract finished flight data** for each aircraft you want to compare. Wait for collection to finish, return to the dashboard, and click **Reload table** to read the saved summaries again. Compare the updated coverage counts and flight periods before deciding which aircraft needs an operational review.
+
+For a worked example, [investigate Regional B’s loss of 600](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Investigate-a-loss-making-aircraft). Follow its three flights to see when to open an individual flight report and when to check the route in Inventory.
