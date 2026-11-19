@@ -10,4 +10,6 @@ How full were your flights at the fare you charged? AirlineSim Enhancement Suite
 
 **[Analyze an aircraft’s profitability](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-an-aircrafts-profitability)** follows one Regional aircraft from its flight results to its total profit or loss. Learn how to check which flights contributed and when their figures were collected.
 
+**[Compare profit across your fleet](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Compare-profit-across-your-fleet)** shows how to shortlist aircraft on the Aircraft Profitability dashboard and decide whether a low total warrants a closer look at operations or a fresh set of flight results.
+
 If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).
