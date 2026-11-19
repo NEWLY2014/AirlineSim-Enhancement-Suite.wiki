@@ -18,4 +18,6 @@ How full were your flights at the fare you charged? AirlineSim Enhancement Suite
 
 **[Monitor competitors on a route](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Monitor-competitors-on-a-route)** compares a rival’s timetable changes with Regional B’s bookings after its Manchester → Amsterdam fare increase.
 
+**[Should you change your schedule when a rival adds flights?](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Should-you-change-your-schedule-when-a-rival-adds-flights)** compares Regional B’s Tuesday and Thursday departures at 220 to decide when to keep watching, test a fare or move a flight.
+
 If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).
