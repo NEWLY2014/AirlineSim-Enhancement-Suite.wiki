@@ -24,3 +24,5 @@ The count beside **Filters** tells you how many aircraft match the current view.
 ## Refresh a fleet again
 
 AES refreshes the roster automatically when AirlineSim replaces the aircraft table. To run the update yourself, click **Extract fleet data** and check the fleet name and count in the new status message. If you see **Fleet extraction failed**, wait for the aircraft list to finish loading and try the button again.
+
+To see what one of your six Regional aircraft earned, continue with [Analyze an aircraft’s profitability](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-an-aircrafts-profitability).

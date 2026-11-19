@@ -8,4 +8,6 @@ How full were your flights at the fare you charged? AirlineSim Enhancement Suite
 
 **[Update your fleet data](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Update-your-fleet-data)** shows how to refresh each fleet’s roster and use the aircraft counts to confirm that the update succeeded.
 
+**[Analyze an aircraft’s profitability](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-an-aircrafts-profitability)** follows one Regional aircraft from its flight results to its total profit or loss. Learn how to check which flights contributed and when their figures were collected.
+
 If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).
