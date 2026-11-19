@@ -1,0 +1,7 @@
+## AirlineSim Enhancement Suite player guide
+
+How full were your flights at the fare you charged? AirlineSim Enhancement Suite (AES) brings flight results and prices together on the Inventory page. Save a snapshot of a route today and you can see how its loads change after your next fare adjustment.
+
+**[Analyze your first route with AES](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Analyze-your-first-route-with-AES)** walks you from your airline’s schedule to a saved snapshot. You’ll learn which flights count toward the load figure and how to decide whether a suggested fare is worth applying.
+
+If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).
