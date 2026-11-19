@@ -16,4 +16,6 @@ How full were your flights at the fare you charged? AirlineSim Enhancement Suite
 
 **[Evaluate a fare change](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Evaluate-a-fare-change)** follows Regional B after its Economy fare rises from 200 to 220. Compare loads in Inventory history, then check what the same outbound flights earned.
 
+**[Monitor competitors on a route](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Monitor-competitors-on-a-route)** compares a rival’s timetable changes with Regional B’s bookings after its Manchester → Amsterdam fare increase.
+
 If you’re setting up AES for the first time, follow the [installation guide](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#installation). To adjust how AES calculates suggested fares, see [pricing settings](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/blob/main/docs/user-manual.md#pricing-settings).

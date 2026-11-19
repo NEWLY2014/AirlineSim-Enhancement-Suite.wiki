@@ -31,3 +31,5 @@ In the [original investigation](https://github.com/NEWLY2014/AirlineSim-Enhancem
 In this example, keeping 220 for another set of comparable departures gives you a chance to see whether the improvement holds. Two completed flights at each fare are an early indication. Similar departure times, seat capacity and operating conditions make the next comparison more informative.
 
 Hold off on a verdict if the only saved analysis price is still 200, the flight results are missing or still airborne, or the later snapshot covers a different mix of aircraft or departure times. Several dated snapshots can also include the same flights. Count distinct departures at each fare before treating repeated observations as fresh evidence. If you have no saved baseline at 200, use identifiable flight records from that fare where available and save the next usable snapshot for a future comparison.
+
+Did another airline add a departure around the same time? [Monitor competitors on the route](https://github.com/NEWLY2014/AirlineSim-Enhancement-Suite/wiki/Monitor-competitors-on-a-route) to see whether its schedule changes line up with the days Regional B lost bookings.
